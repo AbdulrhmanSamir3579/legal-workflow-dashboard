@@ -4,6 +4,14 @@ A real-time monitoring dashboard for legal workflow analytics with WebSocket-pow
 
 ![Dashboard Preview](https://img.shields.io/badge/Angular-18-red) ![Node.js](https://img.shields.io/badge/Node.js-20-green) ![WebSocket](https://img.shields.io/badge/WebSocket-Real--time-blue) ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)
 
+## Screenshots
+
+![Dashboard on a wide screen](exp360-wide.png)
+
+| Tablet | Mobile |
+| --- | --- |
+| ![Dashboard on a tablet](exp360-tablet.png) | ![Dashboard on a phone](exp360-mobile.png) |
+
 ## 🎯 Features
 
 ✅ **Real-Time Monitoring**
